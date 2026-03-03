@@ -1,6 +1,6 @@
 # LangGraph Agentic Summarizer
 
-This repository implements an automated summarization service for academic papers hosted on arXiv. It has an agentic workflow built with **LangGraph** and **LangChain** that loops over the document: identifying key sections, extracting relevant information, generating a draft summary, and evaluating its quality. The LangGraph graph conditions allow the agent to re‑enter extraction or summary nodes until a predefined quality score or iteration limit is reached, demonstrating an agentic, self‑improving process. The service is exposed via a simple REST API implemented with **FastAPI**.
+This repository implements an automated summarization service for academic papers hosted on arXiv. It has an agentic workflow built with **LangGraph** and **LangChain** that loops over the document: identifying key sections, extracting relevant information, generating a draft summary, and evaluating its quality. The LangGraph graph conditions allow the agent to re‑enter extraction or summary nodes until a predefined quality score or iteration limit is reached, demonstrating an agentic, self‑improving process. The service is exposed via a simple REST API implemented with FastAPI.
 
 ## Customization
 
@@ -128,11 +128,6 @@ requests.post("http://localhost:8000/summarize", json={
     "email": "your_email_id@email..com" 
 })
 ```
-
-
-## License
-
-This project is provided under the MIT License. See the `LICENSE` file for details.
 
 ## Acknowledgements
 
