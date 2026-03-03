@@ -1,0 +1,39 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Virtual Environment =====
+venv/
+.env/
+.env.*
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Logs =====
+*.log
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== Streamlit =====
+.streamlit/secrets.toml
+
+# ===== Data files (optional — depends on project) =====
+data/
+*.csv
+*.xlsx
+*.parquet
+
+# ===== Model files =====
+*.pt
+*.pth
+*.h5
+*.ckpt
